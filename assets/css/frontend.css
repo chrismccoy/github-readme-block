@@ -1,0 +1,113 @@
+.wp-block-github-readme {
+	margin: 1.25em 0;
+}
+
+.wp-block-github-readme .grb-heading {
+	margin: 0 0 0.75em;
+	font-weight: 600;
+	line-height: 1.25;
+}
+
+.wp-block-github-readme .grb-heading a {
+	text-decoration: none;
+}
+
+.wp-block-github-readme .grb-heading a:hover,
+.wp-block-github-readme .grb-heading a:focus {
+	text-decoration: underline;
+}
+
+.wp-block-github-readme .grb-content {
+	line-height: 1.6;
+}
+
+.wp-block-github-readme .grb-content > *:first-child {
+	margin-top: 0;
+}
+
+.wp-block-github-readme .grb-content > *:last-child {
+	margin-bottom: 0;
+}
+
+.wp-block-github-readme .grb-content p {
+	margin: 0 0 1em;
+}
+
+.wp-block-github-readme .grb-content ul,
+.wp-block-github-readme .grb-content ol {
+	margin: 0 0 1em 1.25em;
+	padding: 0;
+}
+
+.wp-block-github-readme .grb-content h1,
+.wp-block-github-readme .grb-content h2,
+.wp-block-github-readme .grb-content h3,
+.wp-block-github-readme .grb-content h4,
+.wp-block-github-readme .grb-content h5,
+.wp-block-github-readme .grb-content h6 {
+	line-height: 1.25;
+	margin: 1.2em 0 0.6em;
+}
+
+.wp-block-github-readme .grb-content pre {
+	overflow: auto;
+	padding: 12px;
+	border-radius: 8px;
+	background: rgba(0, 0, 0, 0.04);
+	margin: 1em 0;
+}
+
+.wp-block-github-readme .grb-content code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+		"Liberation Mono", "Courier New", monospace;
+	font-size: 0.95em;
+}
+
+.wp-block-github-readme .grb-content p code,
+.wp-block-github-readme .grb-content li code {
+	padding: 0.1em 0.35em;
+	border-radius: 6px;
+	background: rgba(0, 0, 0, 0.04);
+}
+
+
+.wp-block-github-readme .grb-content img {
+	max-width: 100%;
+	height: auto;
+}
+
+.wp-block-github-readme .grb-content table {
+	border-collapse: collapse;
+	width: 100%;
+	margin: 1em 0;
+	overflow-x: auto;
+	display: block;
+}
+
+.wp-block-github-readme .grb-content th,
+.wp-block-github-readme .grb-content td {
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	padding: 8px 10px;
+	vertical-align: top;
+}
+
+.wp-block-github-readme .grb-content th {
+	font-weight: 600;
+}
+
+.wp-block-github-readme .grb-content blockquote {
+	margin: 1em 0;
+	padding: 0.25em 1em;
+	border-left: 4px solid rgba(0, 0, 0, 0.15);
+	background: rgba(0, 0, 0, 0.02);
+}
+
+.wp-block-github-readme .grb-content hr {
+	border: 0;
+	border-top: 1px solid rgba(0, 0, 0, 0.12);
+	margin: 1.5em 0;
+}
+
+.wp-block-github-readme .grb-content a {
+	word-break: break-word;
+}

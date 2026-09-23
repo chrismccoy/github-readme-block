@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "github/readme",
+	"title": "GitHub README",
+	"category": "widgets",
+	"description": "Embed a GitHub repository README as a block.",
+	"textdomain": "github-readme-block",
+	"attributes": {
+		"repo":        { "type": "string" },
+		"ref":         { "type": "string", "default": "" },
+		"markdown":    { "type": "string" },
+		"showHeading": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "grb-block",
+	"editorStyle":  "grb-block",
+	"style":        "grb-frontend"
+}
